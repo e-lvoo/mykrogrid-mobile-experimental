@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "MyKroGrid Client Ops",
+    "slug": "mykrogrid-client-ops",
+    "scheme": "mykrogrid-client-ops",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#0B1F3A" } },
+    "androidStatusBar": { "backgroundColor": "#0B1F3A", "barStyle": "light-content", "translucent": false },
+    "plugins": [["expo-navigation-bar", { "enforceContrast": false, "style": "dark" }]]
+  }
+}
